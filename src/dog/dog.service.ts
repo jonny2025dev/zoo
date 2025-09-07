@@ -1,0 +1,11 @@
+import { Injectable } from '@nestjs/common';
+
+@Injectable()
+export class DogService {
+    public gethello(): string {
+        return 'WOW - WOW'; 
+    }
+    public introduce(): string {
+        return 'My name is REX !';
+    }
+}
